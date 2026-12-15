@@ -1,0 +1,19 @@
+{
+  "name": "book-review-tracker",
+  "version": "1.0.0",
+  "description": "BookShelf Tracker — Editorial Book Review & Reading Tracker (Advanced Database Lab)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Musa Salman (01-134232-151), Abdul Suboor Khan (01-134232-011) - BS CS Section 7-B",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.4"
+  }
+}
